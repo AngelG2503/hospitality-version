@@ -1,0 +1,10 @@
+streamlit
+langchain-community
+chromadb
+huggingface_hub
+crewai
+langchain-google-genai
+pydantic
+python-dotenv
+setuptools
+fpdf
